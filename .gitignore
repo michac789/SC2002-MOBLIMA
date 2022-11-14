@@ -1,0 +1,10 @@
+venv
+.idea
+bin
+out
+*.class
+*.iml
+command.txt
+sample
+config.bat
+node_modules
